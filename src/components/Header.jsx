@@ -1,3 +1,4 @@
+//Header component for Expence Tracker Dashboard
 function Header() {
   return (
     <header className="site-header">
