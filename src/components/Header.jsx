@@ -5,7 +5,7 @@ function Header() {
       <div className="header-inner">
         <div className="brand-mark" aria-hidden="true">₹</div>
         <div>
-          <h1>Expense Tracker</h1>
+          <h1>Expense Tracker System</h1>
           <p>Manage your income and expenses</p>
         </div>
       </div>

@@ -5,7 +5,7 @@ function Dashboard({ totalIncome, totalExpenses, balance }) {
     <section className="dashboard-section">
       <div className="section-heading">
         <div>
-          <h2>Overview</h2>
+          <h2> ** Overview **</h2>
           <p>Your financial summary</p>
         </div>
       </div>
