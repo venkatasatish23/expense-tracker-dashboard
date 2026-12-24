@@ -1,0 +1,470 @@
+
+/* ===== PREMIUM MIDNIGHT THEME ===== */
+
+.app-shell {
+  min-height: 100vh;
+  color: #F1F5F9;
+  background:
+    radial-gradient(ellipse at 15% 0%, rgba(91, 55, 180, 0.13), transparent 35%),
+    radial-gradient(ellipse at 90% 30%, rgba(36, 75, 145, 0.10), transparent 35%),
+    #080C18;
+}
+
+/* ===== HEADER ===== */
+
+.site-header {
+  background: rgba(13, 18, 34, 0.88);
+  border-bottom: 1px solid rgba(148, 163, 184, 0.12);
+  backdrop-filter: blur(18px);
+}
+
+.header-inner {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 24px;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.brand-mark {
+  width: 48px;
+  height: 48px;
+  display: grid;
+  place-items: center;
+  border-radius: 15px;
+  color: #FFFFFF;
+  background: linear-gradient(135deg, #A78BFA, #6D28D9);
+  box-shadow: 0 5px 25px rgba(139, 92, 246, 0.3);
+  font-size: 25px;
+  font-weight: 800;
+}
+
+.site-header h1 {
+  margin: 0;
+  color: #F8FAFC;
+  font-size: 21px;
+  font-weight: 800;
+  letter-spacing: -0.7px;
+}
+
+.site-header p {
+  margin: 5px 0 0;
+  color: #8792AA;
+  font-size: 12px;
+}
+
+/* ===== MAIN CONTENT ===== */
+
+.main-content {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 38px 24px 60px;
+}
+
+.dashboard-section {
+  margin-bottom: 32px;
+}
+
+.section-heading {
+  margin-bottom: 19px;
+}
+
+.section-heading h2 {
+  margin: 0;
+  color: #F8FAFC;
+  font-size: 23px;
+  font-weight: 800;
+  letter-spacing: -0.7px;
+}
+
+.section-heading p {
+  margin: 6px 0 0;
+  color: #8792AA;
+  font-size: 13px;
+}
+
+/* ===== SUMMARY CARDS ===== */
+
+.summary-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.summary-card {
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(145deg, #171F34, #111827);
+  border: 1px solid rgba(148, 163, 184, 0.13);
+  border-radius: 18px;
+  padding: 25px;
+  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.2);
+  transition: transform 0.25s ease, border-color 0.25s ease;
+}
+
+.summary-card:hover {
+  transform: translateY(-4px);
+  border-color: rgba(167, 139, 250, 0.35);
+}
+
+.summary-card::after {
+  content: "";
+  position: absolute;
+  width: 130px;
+  height: 130px;
+  top: -65px;
+  right: -55px;
+  border-radius: 50%;
+  background: rgba(139, 92, 246, 0.08);
+  filter: blur(5px);
+}
+
+.summary-label {
+  margin: 0 0 15px;
+  color: #9AA6BB;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.7px;
+  text-transform: uppercase;
+}
+
+.summary-card h3 {
+  margin: 0;
+  font-size: clamp(23px, 3vw, 29px);
+  font-weight: 800;
+  letter-spacing: -1px;
+}
+
+.summary-card.income h3 {
+  color: #4ADE80;
+}
+
+.summary-card.expense h3 {
+  color: #FB7185;
+}
+
+.summary-card.balance h3 {
+  color: #B69CFF;
+}
+
+/* ===== CONTENT PANELS ===== */
+
+.content-grid {
+  display: grid;
+  grid-template-columns: minmax(280px, 0.85fr) minmax(0, 1.4fr);
+  gap: 20px;
+  align-items: start;
+}
+
+.panel {
+  background: linear-gradient(145deg, #151D30, #101827);
+  border: 1px solid rgba(148, 163, 184, 0.13);
+  border-radius: 18px;
+  padding: 25px;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.2);
+}
+
+.panel-heading {
+  margin-bottom: 23px;
+}
+
+.panel-heading h2 {
+  margin: 0;
+  color: #F1F5F9;
+  font-size: 17px;
+  font-weight: 700;
+}
+
+.panel-heading p {
+  margin: 6px 0 0;
+  color: #8792AA;
+  font-size: 12px;
+}
+
+/* ===== FORM ===== */
+
+.transaction-form,
+.edit-form {
+  display: grid;
+  gap: 16px;
+}
+
+.transaction-form label,
+.edit-form label {
+  display: grid;
+  gap: 8px;
+  color: #B9C3D5;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.transaction-form input,
+.transaction-form select,
+.edit-form input,
+.edit-form select {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid #303B53;
+  border-radius: 10px;
+  outline: none;
+  color: #F1F5F9;
+  background: #0B1220;
+  font-size: 13px;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.transaction-form input::placeholder,
+.edit-form input::placeholder {
+  color: #68758C;
+}
+
+.transaction-form input:focus,
+.transaction-form select:focus,
+.edit-form input:focus,
+.edit-form select:focus {
+  border-color: #9875F5;
+  box-shadow: 0 0 0 3px rgba(139, 92, 246, 0.14);
+}
+
+/* ===== PRIMARY BUTTON ===== */
+
+.primary-button {
+  border: 1px solid rgba(196, 181, 253, 0.2);
+  border-radius: 10px;
+  padding: 13px 16px;
+  color: #FFFFFF;
+  background: linear-gradient(110deg, #8B5CF6, #6D42D8);
+  box-shadow: 0 6px 20px rgba(109, 66, 216, 0.2);
+  font-size: 13px;
+  font-weight: 700;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.primary-button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 9px 25px rgba(139, 92, 246, 0.35);
+}
+
+/* ===== EMPTY STATE ===== */
+
+.empty-state {
+  min-height: 230px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: #8792AA;
+  text-align: center;
+}
+
+.empty-state span {
+  font-size: 34px;
+}
+
+.empty-state p {
+  margin: 12px 0 5px;
+  color: #E2E8F0;
+  font-weight: 700;
+}
+
+.empty-state small {
+  font-size: 12px;
+}
+
+/* ===== TRANSACTION LIST ===== */
+
+.transaction-list {
+  display: grid;
+}
+
+.transaction-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 14px;
+  padding: 18px 0;
+  border-top: 1px solid rgba(148, 163, 184, 0.12);
+  transition: background 0.2s ease;
+}
+
+.transaction-main {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  min-width: 0;
+}
+
+.transaction-icon {
+  width: 42px;
+  height: 42px;
+  flex: 0 0 auto;
+  display: grid;
+  place-items: center;
+  border: 1px solid rgba(167, 139, 250, 0.15);
+  border-radius: 13px;
+  color: #C4B5FD;
+  background: rgba(139, 92, 246, 0.12);
+  font-size: 21px;
+  font-weight: 700;
+}
+
+.transaction-details {
+  min-width: 0;
+}
+
+.transaction-details h3 {
+  margin: 0;
+  overflow-wrap: anywhere;
+  color: #F1F5F9;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.transaction-details p {
+  margin: 6px 0 0;
+  color: #8792AA;
+  font-size: 11px;
+  text-transform: capitalize;
+}
+
+.transaction-details p span {
+  padding: 0 4px;
+  color: #56627A;
+}
+
+.transaction-side {
+  display: grid;
+  justify-items: end;
+  gap: 9px;
+}
+
+.transaction-side strong {
+  font-size: 13px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.amount-income {
+  color: #4ADE80;
+}
+
+.amount-expense {
+  color: #FB7185;
+}
+
+/* ===== ACTION BUTTONS ===== */
+
+.action-row {
+  display: flex;
+  gap: 7px;
+}
+
+.small-button {
+  border: 1px solid transparent;
+  border-radius: 8px;
+  padding: 7px 10px;
+  font-size: 11px;
+  font-weight: 700;
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.small-button:hover {
+  transform: translateY(-1px);
+}
+
+.secondary-button {
+  color: #C5CEE0;
+  background: #29354A;
+}
+
+.secondary-button:hover {
+  background: #39465E;
+}
+
+.delete-button {
+  color: #FDA4AF;
+  background: rgba(244, 63, 94, 0.12);
+}
+
+.delete-button:hover {
+  background: rgba(244, 63, 94, 0.23);
+}
+
+.save-button {
+  color: #FFFFFF;
+  background: #8052E8;
+}
+
+.save-button:hover {
+  background: #966CF5;
+}
+
+/* ===== EDIT FORM ===== */
+
+.edit-form {
+  width: 100%;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.edit-form .action-row {
+  grid-column: 1 / -1;
+}
+
+/* ===== SCROLLBAR ===== */
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #080C18;
+}
+
+::-webkit-scrollbar-thumb {
+  border-radius: 10px;
+  background: #37415A;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #8B5CF6;
+}
+
+/* ===== RESPONSIVE DESIGN ===== */
+
+@media (max-width: 760px) {
+  .main-content {
+    padding: 25px 16px 40px;
+  }
+
+  .header-inner {
+    padding: 18px 16px;
+  }
+
+  .summary-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .content-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .transaction-item {
+    align-items: flex-start;
+  }
+}
+
+@media (max-width: 420px) {
+  .transaction-item {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .transaction-side {
+    justify-items: start;
+  }
+
+  .edit-form {
+    grid-template-columns: 1fr;
+  }
+}
